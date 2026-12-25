@@ -62,15 +62,16 @@
 
   <p class="eyebrow">Mira</p>
   <h1>Privacy Policy</h1>
-  <p class="updated">Last updated: 24 August 2026</p>
+  <p class="updated">Last updated: 25 December 2026</p>
 
   <p class="lead">
-    Mira does not collect your data. There is no account, no sign-in, and no server
-    of ours for anything to be sent to.
+    Your photos and your words never leave your iPhone. There is no account and no
+    sign-in. From version 1.2, Mira sends anonymous usage events, such as "the paywall
+    was opened", so I can see which parts of the app work.
   </p>
 
   <h2>What stays on your device</h2>
-  <p>Everything Mira knows about you lives on your iPhone and nowhere else:</p>
+  <p>Your board and your settings live on your iPhone and nowhere else:</p>
   <ul>
     <li>The photos you add to your board. Mira copies them into its own storage so the widget can show them. They are never uploaded.</li>
     <li>The phrases you save or write yourself.</li>
@@ -83,8 +84,27 @@
 
   <h2>What Mira sends</h2>
   <p>
-    Nothing. Mira contains no analytics, no advertising, no tracking and no third-party
-    SDKs of any kind, and it makes no network requests of its own.
+    Versions before 1.2 send nothing. From version 1.2, Mira sends a short event when
+    you do certain things in the app:
+  </p>
+  <ul>
+    <li>Opening the app, whether a Mira widget is installed, opening the instructions for adding one, and being asked for an App Store rating.</li>
+    <li>Which onboarding steps were seen or skipped, how many life areas were chosen (not which ones), the time of day picked for the reminder, and whether notifications were allowed.</li>
+    <li>Opening or closing the paywall, choosing a plan, and whether a purchase was started, completed, cancelled, failed or restored.</li>
+    <li>Adding or editing a photo, saving or changing a phrase, and pinning one for the day. The event says that it happened, never which photo or what the phrase says.</li>
+  </ul>
+  <p>
+    Each event carries the time, the app version and a random ID that Mira creates on your
+    phone. The ID is not connected to your name, your email or your Apple Account, and
+    deleting the app deletes it from your phone.
+  </p>
+  <p>
+    The events are processed for me by <a href="https://posthog.com/privacy">PostHog</a>,
+    on servers in the European Union. As with any internet request, PostHog receives your
+    IP address when an event arrives; Mira asks it not to work out your location from it.
+    The events are used only to improve Mira. They are not sold, not used for advertising,
+    and not used to follow you across other apps or websites. Mira contains no advertising
+    and no third-party SDKs.
   </p>
 
   <h2>Notifications</h2>
@@ -97,8 +117,8 @@
   <h2>Purchases</h2>
   <p>
     Subscriptions and the one-time purchase are handled entirely by Apple. Mira never
-    sees your name, your payment details or your Apple Account — it only records on your
-    device whether a purchase is currently active. Apple's own privacy policy covers that
+    sees your name, your payment details or your Apple Account. It records on your device
+    whether a purchase is currently active, and sends the anonymous events described above. Apple's own privacy policy covers that
     transaction. You can manage or cancel a subscription from inside Mira's settings, or
     in iOS Settings under your name → Subscriptions.
   </p>
@@ -111,21 +131,21 @@
 
   <h2>Children</h2>
   <p>
-    Mira is not directed at children under 13, and it collects nothing from anyone of any
-    age.
+    Mira is not directed at children under 13.
   </p>
 
   <h2>Your rights</h2>
   <p>
-    Because Mira holds no data outside your device, there is nothing for us to look up,
-    export or delete on your behalf. Deleting the app removes everything it ever stored.
+    Deleting the app removes everything stored on your phone, including the random ID.
+    Usage events already sent carry no name or contact details, so I normally can't tell
+    which ones came from you. If you have a question or a request about them, write to the
+    address below.
   </p>
 
   <h2>Changes to this policy</h2>
   <p>
-    If a future version of Mira ever starts collecting anything — analytics, for example —
-    this page will be updated before that version ships, and the App Store privacy label
-    will change with it.
+    If what Mira collects ever changes, this page will be updated before that version
+    ships, and the App Store privacy label will change with it.
   </p>
 
   <h2>Contact</h2>
