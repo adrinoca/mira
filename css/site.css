@@ -344,6 +344,14 @@ a.wall-card:hover p { text-decoration: underline; text-underline-offset: 3px; }
 .guide-bullets { display: grid; gap: 8px; margin: 18px 0 0; padding-left: 20px; color: var(--text-2); }
 .guide-shot { margin: 28px 0 0; }
 .guide-shot img { width: 100%; max-width: 320px; height: auto; border-radius: 28px; border: 1px solid var(--hairline); }
+.guide-board { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 24px 12px; margin-top: 28px; }
+.guide-board figure { margin: 0; }
+.guide-board img { width: 100%; height: auto; aspect-ratio: 4 / 5; object-fit: cover; border-radius: 14px; }
+.guide-board figcaption { margin-top: 10px; color: var(--text-2); font-size: 14px; line-height: 1.45; }
+.guide-board strong { display: block; color: var(--text); font-size: 16px; }
+.guide-section .guide-credits { margin-top: 20px; font-size: 12px; opacity: .7; }
+.guide-credits a { color: inherit; }
+@media (max-width: 620px) { .guide-board { grid-template-columns: repeat(2, minmax(0, 1fr)); } }
 .guide-section .guide-link { margin-top: 18px; }
 .guide-section .guide-tip { margin-top: 20px; padding: 16px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--hairline); font-size: 15px; }
 @media (max-width: 760px) { .guide { padding-top: 96px; } .guide-closing .store-badge { display: none; } }
