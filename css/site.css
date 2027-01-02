@@ -335,6 +335,13 @@ a.wall-card:hover p { text-decoration: underline; text-underline-offset: 3px; }
 .guide-head .eyebrow a { color: inherit; text-decoration: none; }
 .guide-head h1 { margin: 16px 0 26px; font-size: clamp(40px, 6.4vw, 72px); }
 .guide-intro { margin-top: 14px; color: var(--text-2); font-size: clamp(17px, 1.6vw, 20px); }
+.guide-contents, .guide-resources { margin-top: 32px; }
+.guide-contents > p { color: var(--text-3); font-size: 14px; }
+.guide-contents ul, .guide-resources ul { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px 24px; padding-left: 20px; margin: 14px 0 0; }
+.guide-contents a { color: var(--text-2); }
+.guide-resources { padding: 22px; background: var(--surface); border: 1px solid var(--hairline); border-radius: 14px; }
+.guide-resources h2 { font-size: 26px; }
+@media (max-width: 520px) { .guide-contents ul, .guide-resources ul { grid-template-columns: 1fr; } }
 .guide-section, .guide-closing { margin-top: 64px; padding-top: 48px; border-top: 1px solid var(--hairline); }
 .guide-section h2, .guide-closing h2 { margin-bottom: 16px; font-size: clamp(28px, 3.4vw, 38px); }
 .guide-section p, .guide-closing p { margin-top: 12px; color: var(--text-2); }
