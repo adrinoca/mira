@@ -362,3 +362,42 @@ a.wall-card:hover p { text-decoration: underline; text-underline-offset: 3px; }
 .guide-section .guide-link { margin-top: 18px; }
 .guide-section .guide-tip { margin-top: 20px; padding: 16px 18px; border-radius: 14px; background: var(--surface); border: 1px solid var(--hairline); font-size: 15px; }
 @media (max-width: 760px) { .guide { padding-top: 96px; } .guide-closing .store-badge { display: none; } }
+
+.wallpaper-maker {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 260px);
+  gap: clamp(24px, 5vw, 56px);
+  margin-top: 32px;
+  padding: clamp(18px, 4vw, 34px);
+  border: 1px solid var(--hairline);
+  border-radius: 24px;
+  background: var(--surface);
+}
+.wallpaper-maker[hidden] { display: none; }
+.wallpaper-controls { display: flex; flex-direction: column; align-self: center; gap: 8px; color: var(--text); min-width: 0; }
+.wallpaper-controls label { font-weight: 600; }
+.wallpaper-controls label span { font-weight: 400; color: var(--text-2); }
+.wallpaper-controls input, .wallpaper-controls select, .wallpaper-controls button {
+  width: 100%; min-width: 0; min-height: 44px; padding: 8px 12px;
+  border: 1px solid var(--hairline); border-radius: 10px;
+  background: var(--ground); color: var(--text); font: inherit;
+}
+.wallpaper-controls input[type="file"] { padding-inline: 8px; }
+.wallpaper-controls input::file-selector-button { margin-right: 8px; }
+.wallpaper-controls button { cursor: pointer; }
+.wallpaper-controls .wallpaper-sample { margin-bottom: 12px; }
+.wallpaper-controls .wallpaper-download {
+  margin-top: 12px; background: var(--cream); color: #281C16; font-weight: 600;
+}
+.wallpaper-controls .wallpaper-download:disabled { opacity: .52; cursor: default; }
+.wallpaper-controls [data-wallpaper-status] { min-height: 3em; font-size: 14px; color: var(--text-2); }
+.wallpaper-preview { width: min(100%, 260px); margin: 0 auto; }
+.wallpaper-screen { position: relative; overflow: hidden; border: 1px solid var(--hairline); border-radius: 24px; }
+.wallpaper-screen canvas { display: block; width: 100%; height: auto; }
+.wallpaper-clock { position: absolute; text-align: center; inset: 5.5% 0 auto; font-size: clamp(36px, 8vw, 56px); line-height: 1; }
+.wallpaper-preview figcaption { margin-top: 8px; text-align: center; font-size: 13px; color: var(--text-2); }
+.guide-closing.wallpaper-cta .store-badge { display: inline-flex; }
+@media (max-width: 620px) {
+  .wallpaper-maker { grid-template-columns: 1fr; }
+  .wallpaper-preview { max-width: 210px; }
+}
